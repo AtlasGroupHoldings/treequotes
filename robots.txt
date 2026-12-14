@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atlasgroupholdings.github.io/treequotes/sitemap.xml
