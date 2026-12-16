@@ -40,7 +40,7 @@
       body: JSON.stringify(data)
     }).then(function (r) { return r.json(); }).then(function (j) {
       if (done) return; done = true; clearTimeout(timer);
-      if (j && (j.success === true || j.success === 'true')) { location.href = 'thanks.html'; }
+      if (j && (j.success === true || j.success === 'true')) { location.href = '/thanks.html'; }
       else { fallback(); }
     }).catch(function () {
       if (done) return; done = true; clearTimeout(timer); fallback();
